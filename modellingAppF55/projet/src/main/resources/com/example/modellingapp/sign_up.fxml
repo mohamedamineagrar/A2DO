@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<HBox prefHeight="400" prefWidth="600" spacing="0" style="-fx-background-color: #2b2b2b;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.modellingapp.A2DO.src.controllers.MainController">
+
+    <StackPane HBox.hgrow="ALWAYS">
+        <Rectangle arcHeight="50" arcWidth="50" fill="linear-gradient(from 0% 0% to 100% 100%, #0b84ff, #1e3c72)" height="182.0" width="190.0" />
+
+        <ImageView fitHeight="100" fitWidth="100" preserveRatio="true">
+            <image>
+                <Image url="@/shapes A2DO/logoA2DO-preview.png" />
+            </image>
+        </ImageView>
+    </StackPane>
+
+
+    <VBox alignment="CENTER" spacing="10.0" style="-fx-padding: 30;" HBox.hgrow="ALWAYS">
+        <Label style="-fx-font-size: 24px; -fx-text-fill: #dddddd;" text="Sign up" />
+
+        <TextField fx:id="user" maxWidth="180" promptText="Username" style="-fx-background-color: #3c3f41; -fx-text-fill: #dddddd; -fx-prompt-text-fill: gray;" />
+        <TextField fx:id="email" maxWidth="180" promptText="Email" style="-fx-background-color: #3c3f41; -fx-text-fill: #dddddd; -fx-prompt-text-fill: gray;" />
+
+        <PasswordField fx:id="pwd" maxWidth="180" promptText="Password" style="-fx-background-color: #3c3f41; -fx-text-fill: #dddddd; -fx-prompt-text-fill: gray;" />
+
+        <Button fx:id="signupB" prefWidth="150" style="-fx-background-color: #0b84ff; -fx-text-fill: white; -fx-background-radius: 5px;" text="Sign up" onAction="#Register" />
+        <Label fx:id="messageLabel" maxWidth="180" wrapText="true" style="-fx-text-fill: #ff5555; -fx-font-weight: bold;" />
+
+        <VBox spacing="3" alignment="CENTER">
+            <Hyperlink fx:id="BackLogin" style="-fx-text-fill: #0b84ff;" text="Login" underline="true" onAction="#BackLogin" />
+            <Hyperlink fx:id="Back2" style="-fx-text-fill: #0b84ff;" text="Back" underline="true" onAction="#BackLinks"/>
+        </VBox>
+
+    </VBox>
+
+</HBox>

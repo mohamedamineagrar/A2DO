@@ -1,0 +1,26 @@
+.root {
+    -fx-background-color: #2b2b2b;
+    -fx-text-fill: #dddddd;
+}
+
+.text-field, .password-field {
+    -fx-background-color: #3c3f41;
+    -fx-text-fill: #dddddd;
+    -fx-prompt-text-fill: gray;
+}
+
+.button {
+    -fx-background-color: #0b84ff;
+    -fx-text-fill: white;
+    -fx-background-radius: 5px;
+}
+
+.hyperlink {
+    -fx-text-fill: #0b84ff;
+}
+
+#logo {
+
+ -fx-border-radius:5px;
+
+}
